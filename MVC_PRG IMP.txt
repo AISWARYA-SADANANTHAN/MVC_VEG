@@ -1,0 +1,2 @@
+'obj' zip file must placed inside the 'MVC_PRG' project folder.
+'Image' zip file must be places inside the 'wwwroot' folder.
